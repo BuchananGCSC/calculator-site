@@ -91,7 +91,7 @@ function onKey(e){if(e.ctrlKey||e.metaKey||e.altKey)return;
  else if(e.key=="Enter"||e.key=="=")a="eq";else if(e.key=="Backspace")a="del";else if(e.key=="Escape")a="clr";
  else if(e.key=="ArrowLeft")a="left";else if(e.key=="ArrowRight")a="right";
  else if(e.key=="p")a="ins:π";else if(e.key=="s")a="ins:sin(";else if(e.key=="c")a="ins:cos(";else if(e.key=="t")a="ins:tan(";
- else if(e.key=="r")a="ins:√(";else if(e.key=="E")a="ins:E";
+ else if(e.key=="r")a="ins:√(";else if(e.key=="E"||e.key=="e")a="ins:E";
  if(a){e.preventDefault();S.second=false;run(a);render()}}
 addEventListener("keydown",onKey);
 $("tog").onclick=()=>{S.sci=!S.sci;render()};
